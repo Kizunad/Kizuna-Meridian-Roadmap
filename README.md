@@ -24,4 +24,5 @@
 ## 时间
 
 - 12-15：0.1.1 发布。下载：https://github.com/Kizunad/Kizuna-Meridian-Releases/releases/tag/v0.1.1
+- 12-20：小更新 0.1.1.1、0.1.1.2 放出，用主菜单的「模组更新」直接更新；服务器和玩家要更新到同一版。https://github.com/Kizunad/Kizuna-Meridian-Releases/releases
 - 0.1.2 计划在 0.1.1 之后两周发布，届时可以用主菜单的「模组更新」直接更新。
